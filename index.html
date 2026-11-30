@@ -1,0 +1,973 @@
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cedargrove — Landscape Architecture &amp; Garden Design in New York</title>
+<meta name="description" content="We design, plant, and care for private residential gardens across New York &amp; the Hudson Valley.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cedargrove — Landscape Architecture &amp; Garden Design in New York">
+<meta property="og:description" content="We design, plant, and care for private residential gardens across New York &amp; the Hudson Valley.">
+<meta property="og:site_name" content="Cedargrove">
+<meta name="theme-color" content="#1b2e22">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2e22'/%3E%3Cpath d='M43.5 22.5A13 13 0 1 0 43.5 41.5' fill='none' stroke='%23c5e063' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Unbounded:wght@300;500;700&family=Onest:wght@300;400;500;600&family=Spectral:ital,wght@1,400&display=swap">
+<style>
+/* Layout: one fixed full-bleed garden photo behind the whole page; every section is a frosted-glass panel floating over it. Giant wordmark crosses the glass edge in the hero. */
+:root {
+  --ink: #F3F6EF;
+  --muted: rgba(243, 246, 239, .78);
+  --faint: rgba(243, 246, 239, .55);
+  --glass: rgba(20, 36, 25, .46);
+  --glass-strong: rgba(17, 31, 21, .62);
+  --edge: rgba(255, 255, 255, .18);
+  --lime: #CFE88A;
+  --on-lime: #1B2A12;
+  --deep: #0F1A12;
+  --f-display: "Unbounded", "Segoe UI", sans-serif;
+  --f-body: "Onest", "Segoe UI", system-ui, sans-serif;
+  --f-latin: "Spectral", Georgia, serif;
+  --wrap: 1240px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--deep); color: var(--ink); font: 400 1.0625rem/1.65 var(--f-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { margin: 0; font-weight: 500; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.latin { font-family: var(--f-latin); font-style: italic; }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 4px; }
+
+/* Fixed backdrop photo */
+.backdrop { position: fixed; inset: 0; z-index: -1; }
+.backdrop img { width: 100%; height: 100%; object-fit: cover; }
+.backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 20, 12, .25), rgba(10, 20, 12, .55)); }
+
+.wrap {
+  max-width: var(--wrap); margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 700px) { .wrap { padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)); } }
+
+.glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .02)), var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid var(--edge);
+  border-radius: 28px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 40px 80px -40px rgba(0, 0, 0, .6);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: var(--glass-strong); } }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 500 .98rem/1 var(--f-body); padding: 1rem 1.5rem; border-radius: 999px;
+  text-decoration: none; cursor: pointer; border: 1px solid transparent;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.btn-lime { background: var(--lime); color: var(--on-lime); }
+.btn-lime:hover { background: #FFFFFF; }
+.btn-ghost { border-color: rgba(255, 255, 255, .45); color: var(--ink); background: rgba(255, 255, 255, .06); }
+.btn-ghost:hover { background: rgba(255, 255, 255, .16); border-color: #FFFFFF; }
+
+/* Header: floating glass bar */
+.top { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); z-index: 5; margin-top: 12px; }
+.top .bar { display: flex; align-items: center; gap: 2rem; padding: .6rem .7rem .6rem 1.2rem; border-radius: 999px; }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--f-display); font-weight: 500; font-size: 1.05rem; letter-spacing: .04em; }
+.brand svg { width: 34px; height: 34px; flex: none; }
+.nav { display: flex; gap: 1.5rem; margin-left: auto; font-size: .93rem; }
+.nav a { text-decoration: none; color: var(--muted); transition: color .15s; }
+.nav a:hover { color: var(--ink); }
+.top .btn { padding: .72rem 1.15rem; font-size: .9rem; }
+/* Mobile menu: burger opens a glass drawer under the header bar */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.menu-btn, .nav-cta { display: none; }
+.menu-btn { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .3); background: rgba(255, 255, 255, .08); color: var(--ink); cursor: pointer; place-items: center; align-content: center; gap: 6px; padding: 0; transition: background-color .4s var(--ease), border-color .4s var(--ease); }
+.menu-btn span { display: block; width: 18px; height: 1.6px; border-radius: 2px; background: currentColor; transition: transform .45s var(--ease); }
+.menu-btn:hover { background: rgba(255, 255, 255, .16); border-color: rgba(255, 255, 255, .6); }
+.top.open .menu-btn span:first-child { transform: translateY(3.8px) rotate(45deg); }
+.top.open .menu-btn span:last-child { transform: translateY(-3.8px) rotate(-45deg); }
+@media (max-width: 900px) {
+  .menu-btn { display: grid; }
+  .top .top-cta { margin-left: auto; }
+  .nav {
+    position: absolute; left: 0; right: 0; top: calc(100% + 10px); margin: 0;
+    flex-direction: column; gap: .2rem; padding: .7rem; border-radius: 24px;
+    background: rgba(17, 31, 21, .97); border: 1px solid var(--edge);
+    box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .7);
+    -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+    opacity: 0; visibility: hidden; transform: translateY(-8px);
+    transition: opacity .4s var(--ease), transform .4s var(--ease), visibility 0s linear .4s;
+  }
+  .top.open .nav { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .nav a:not(.btn) { padding: .8rem 1rem; border-radius: 14px; font-size: 1.05rem; color: var(--ink); }
+  .nav a:not(.btn):hover { background: rgba(255, 255, 255, .08); }
+  .nav-cta { display: inline-flex; margin-top: .4rem; }
+}
+@media (max-width: 520px) { .top .top-cta { display: none; } .menu-btn { margin-left: auto; } }
+.ig-link { font-family: var(--f-display); font-size: 1.2rem; color: var(--lime); text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.ig-link:hover { color: #FFFFFF; }
+.direct .socials { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
+.social { display: inline-flex; align-items: center; gap: .55rem; padding: .65rem 1.1rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .3); background: rgba(255, 255, 255, .08); color: var(--ink); font-weight: 500; text-decoration: none; transition: background-color .2s, border-color .2s, color .2s; }
+.social svg { width: 20px; height: 20px; flex: none; color: var(--lime); }
+.social:hover { background: rgba(255, 255, 255, .16); border-color: var(--lime); }
+footer a { color: var(--lime); text-underline-offset: 3px; }
+
+/* Hero */
+.hero { padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem); }
+.hero-stage { position: relative; border-radius: 32px; overflow: hidden; min-height: clamp(560px, 82vh, 820px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 1px solid var(--edge); box-shadow: 0 50px 100px -50px rgba(0, 0, 0, .7); }
+.hero-stage > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 60%; z-index: 0; }
+.hero-panel, .hero-word, .hero-badge { z-index: 1; }
+.hero-panel { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 1.4rem; padding: clamp(1.6rem, 4vw, 3.2rem); border-radius: 0; border: 0; border-right: 1px solid var(--edge); box-shadow: none; }
+.hero-word {
+  position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-80%);
+  margin: 0; text-align: center; pointer-events: none;
+  font-family: var(--f-display); font-weight: 700; letter-spacing: -0.02em; line-height: .9;
+  font-size: clamp(2.8rem, 11.4vw, 10.5rem); color: #FFFFFF;
+  text-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+  animation: rise 1.1s cubic-bezier(.2, .7, .2, 1) both;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(-66%); } to { opacity: 1; transform: translateY(-80%); } }
+.hero h1 { font-family: var(--f-display); font-weight: 300; font-size: clamp(1.6rem, 2.6vw, 2.3rem); line-height: 1.2; letter-spacing: -0.01em; max-width: 26rem; }
+.hero .lead { color: var(--muted); max-width: 28rem; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.hero-badge { position: absolute; right: clamp(16px, 3vw, 32px); bottom: clamp(16px, 3vw, 32px); display: flex; gap: 1.4rem; padding: 1rem 1.3rem; border-radius: 20px; }
+.hero-badge div { display: grid; }
+.hero-badge b { font-family: var(--f-display); font-weight: 500; font-size: 1.35rem; color: var(--lime); }
+.hero-badge span { font-size: .8rem; color: var(--muted); }
+@media (max-width: 860px) {
+  .hero-stage { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero-word { order: -1; position: relative; top: auto; transform: none; padding: 9rem 0 1.2rem; animation-name: rise-m; }
+  .hero-panel { border-right: 0; border-top: 1px solid var(--edge); }
+  .hero-stage > img { object-position: 40% 92%; }
+  .hero-word { text-shadow: 0 4px 30px rgba(0, 0, 0, .45); }
+  .hero-badge { order: 1; position: relative; right: auto; bottom: auto; margin: 0 16px 16px; justify-self: start; gap: 1.1rem; }
+  .hero-badge b { font-size: 1.1rem; }
+}
+.hero-badge b, .hero-badge span { white-space: nowrap; }
+.top .btn { white-space: nowrap; }
+@media (max-width: 420px) { .brand { font-size: .95rem; } .top .bar { gap: .8rem; } .top .btn { padding: .65rem .9rem; font-size: .85rem; } }
+/* Wordmark split on the glass seam: "CEDAR" ends at the panel edge, "GROVE" starts from it */
+/* Wordmark uses Archivo Expanded: Unbounded's bold E has a slanted spine that looks crooked at this size */
+.hero-word { font-family: "Archivo", var(--f-display); font-weight: 800; font-stretch: 125%; letter-spacing: -0.01em; }
+@media (max-width: 860px) {
+  .hero-word { font-size: clamp(2.6rem, 18vw, 7rem); display: grid; justify-items: center; }
+  .hero-badge { flex-wrap: wrap; gap: .7rem 1rem; margin-right: 16px; padding: .9rem 1rem; }
+  .hero-badge b { font-size: 1rem; }
+  .hero-badge span { font-size: .72rem; }
+}
+@media (min-width: 861px) {
+  /* Word sits in the upper part of the stage; the panel reserves that space so the heading never runs under it */
+  .hero-stage { --word-size: clamp(2.4rem, 9.2vw, 7.3rem); --word-top: clamp(2rem, 6vh, 4rem); }
+  .hero-word { font-size: var(--word-size); top: var(--word-top); transform: none; animation-name: rise-m; }
+  .hero-panel { padding-top: calc(var(--word-top) + var(--word-size) * 1.15 + 2.5rem); }
+  .hero-word { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero-word span:first-child { text-align: right; padding-right: var(--seam-l, .05em); }
+  .hero-word span:last-child { text-align: left; margin-left: var(--seam-r, -.05em); }
+}
+/* Narrow desktops: keep the stats badge inside the photo half */
+@media (min-width: 861px) and (max-width: 1180px) {
+  .hero-badge { gap: .9rem; padding: .8rem 1rem; }
+  .hero-badge b { font-size: 1.1rem; }
+  .hero-badge span { font-size: .74rem; }
+}
+@keyframes rise-m { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Sections */
+section { scroll-margin-top: 100px; }
+.sec { padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+.panel { padding: clamp(1.6rem, 4.5vw, 4rem); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.2rem); }
+.sec-head h2, .split h2 { font-family: var(--f-display); font-weight: 500; font-size: clamp(1.9rem, 3.8vw, 3.2rem); line-height: 1.05; letter-spacing: -0.02em; }
+.sec-head p { color: var(--muted); max-width: 32rem; }
+@media (max-width: 760px) { .sec-head { grid-template-columns: minmax(0, 1fr); } }
+
+/* Plan */
+.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.split p { margin-top: 1.2rem; color: var(--muted); max-width: 30rem; }
+.legend { list-style: none; padding: 0; margin: 1.8rem 0 0; display: grid; gap: .8rem; }
+.legend li { display: flex; gap: .8rem; align-items: baseline; }
+.legend .n { flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--lime); color: var(--on-lime); font-size: .78rem; font-weight: 600; display: inline-grid; place-items: center; transform: translateY(-2px); }
+.legend .latin { font-size: 1.1rem; }
+.legend small { color: var(--faint); font-size: .9rem; }
+.plan-box { border-radius: 20px; overflow: hidden; background: rgba(255, 255, 255, .04); border: 1px solid var(--edge); }
+@media (max-width: 900px) { .split { grid-template-columns: minmax(0, 1fr); } }
+.plan { display: block; width: 100%; height: auto; }
+.p-hatch line { stroke: rgba(207, 232, 138, .35); stroke-width: .8; }
+.p-lawn { stroke: rgba(207, 232, 138, .4); stroke-width: .8; }
+.p-contour { fill: none; stroke: rgba(255, 255, 255, .22); stroke-width: .8; }
+.p-contour.major { stroke: rgba(255, 255, 255, .4); stroke-width: 1.3; }
+.p-band-out { fill: none; stroke: rgba(255, 255, 255, .35); stroke-width: 20; stroke-linecap: round; }
+.p-band-in { fill: none; stroke: #2A3A2D; stroke-width: 17; stroke-linecap: round; }
+.p-house { fill: rgba(255, 255, 255, .08); stroke: rgba(255, 255, 255, .55); stroke-width: .9; }
+.p-canopy { fill: #6E9A5B; fill-opacity: .55; stroke: #A9CF8C; stroke-width: 1; }
+.p-canopy.big { fill-opacity: .35; }
+.p-shrub { fill: #E7A9C4; fill-opacity: .3; stroke: #E7A9C4; stroke-width: .8; }
+.p-grass { stroke: var(--lime); stroke-width: 1.1; stroke-linecap: round; }
+.p-trunk { fill: #FFFFFF; }
+.p-tag circle { fill: var(--lime); }
+.p-tag text { fill: var(--on-lime); font: 600 11px var(--f-body); text-anchor: middle; dominant-baseline: central; }
+.p-text { fill: var(--faint); font: 400 10px var(--f-body); }
+.p-mark { stroke: rgba(255, 255, 255, .7); stroke-width: 1; fill: none; }
+.p-mark-fill { fill: rgba(255, 255, 255, .8); }
+.animate .p-contour { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.2, .6, .2, 1) forwards; animation-delay: calc(var(--i) * 90ms); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+/* Services */
+.services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.service { display: flex; flex-direction: column; gap: .7rem; padding: 1.5rem; border-radius: 20px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); transition: background-color .25s, border-color .25s; min-width: 0; }
+.service:hover { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .25); }
+.service svg { width: 38px; height: 38px; color: var(--ink); }
+.service svg .acc { color: var(--lime); }
+.service h3 { font-size: 1.12rem; line-height: 1.25; font-weight: 600; }
+.service p { color: var(--muted); font-size: .95rem; }
+@media (max-width: 980px) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .services { grid-template-columns: minmax(0, 1fr); } }
+
+/* Projects: photo with glass caption */
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+.project { position: relative; margin: 0; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 3.4; max-width: 100%; min-width: 0; border: 1px solid var(--edge); }
+.project img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2, .6, .2, 1); }
+.project:hover img { transform: scale(1.04); }
+.project figcaption { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 1.2rem 1.3rem; border-radius: 18px; display: grid; gap: .4rem; }
+.project h3 { font-family: var(--f-display); font-weight: 500; font-size: 1.25rem; line-height: 1.2; }
+.project .meta { font-size: .88rem; color: var(--lime); font-variant-numeric: tabular-nums; }
+.project .desc { font-size: .95rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .projects { grid-template-columns: minmax(0, 1fr); }
+  .project { aspect-ratio: 3 / 4; }
+}
+
+/* Process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+.step { display: flex; flex-direction: column; gap: .6rem; padding: 1.4rem; border-radius: 20px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); min-width: 0; }
+.step .num { font-family: var(--f-display); font-size: 2rem; font-weight: 300; color: var(--lime); line-height: 1; }
+.step h3 { font-size: 1.08rem; font-weight: 600; }
+.step p { color: var(--muted); font-size: .93rem; flex: 1; }
+.step .time { align-self: start; font-size: .82rem; padding: .3rem .75rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .3); white-space: nowrap; }
+@media (max-width: 1100px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+
+/* Quote */
+.quote { padding: clamp(2rem, 6vw, 5rem); text-align: left; }
+.quote blockquote { margin: 0; max-width: 46rem; font-family: var(--f-display); font-weight: 300; font-size: clamp(1.4rem, 3vw, 2.4rem); line-height: 1.3; }
+.quote cite { display: block; margin-top: 1.2rem; font-style: normal; color: var(--lime); }
+
+/* Plants */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 640px; }
+th, td { text-align: left; padding: 1rem 1.2rem 1rem 0; border-bottom: 1px solid rgba(255, 255, 255, .14); vertical-align: baseline; }
+tbody tr:last-child td { border-bottom: 0; }
+th { font-weight: 500; font-size: .85rem; color: var(--faint); }
+td.latin { font-size: 1.12rem; }
+td.zone { color: var(--lime); font-variant-numeric: tabular-nums; }
+td.note { color: var(--muted); }
+
+/* Prices */
+.prices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.price { display: flex; flex-direction: column; gap: .7rem; padding: 1.6rem; border-radius: 20px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); }
+.price h3 { font-size: 1.1rem; font-weight: 600; }
+.price p { color: var(--muted); font-size: .93rem; flex: 1; }
+.price .sum { font-family: var(--f-display); font-weight: 500; font-size: 1.3rem; }
+.price.main { background: var(--lime); color: var(--on-lime); border-color: var(--lime); }
+.price.main p { color: rgba(27, 42, 18, .8); }
+.price-note { margin-top: 1.2rem; font-size: .9rem; color: var(--faint); }
+@media (max-width: 980px) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .prices { grid-template-columns: minmax(0, 1fr); } }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 5rem); }
+.contact-grid .intro { margin-top: 1.2rem; color: var(--muted); max-width: 28rem; }
+.direct { margin-top: 2.2rem; display: grid; gap: 1.1rem; }
+.direct div { display: grid; }
+.direct span { font-size: .85rem; color: var(--faint); }
+.direct b { font-family: var(--f-display); font-weight: 400; font-size: 1.2rem; overflow-wrap: anywhere; user-select: all; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-content: start; }
+.field { display: grid; gap: .4rem; min-width: 0; }
+.field.full { grid-column: 1 / -1; }
+label { font-size: .9rem; font-weight: 500; }
+input, select, textarea {
+  font: inherit; font-size: 1rem; color: var(--ink); width: 100%;
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .22); border-radius: 14px; padding: .85rem 1rem;
+}
+input::placeholder, textarea::placeholder { color: var(--faint); }
+select option { color: #1B2A12; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--lime); outline-offset: 1px; border-color: transparent; }
+textarea { min-height: 7rem; resize: vertical; }
+.hint { font-size: .82rem; color: var(--faint); }
+form .btn { justify-self: start; }
+.status { grid-column: 1 / -1; padding: 1rem 1.1rem; border-radius: 14px; background: rgba(207, 232, 138, .16); border: 1px solid rgba(207, 232, 138, .4); font-size: .95rem; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { form { grid-template-columns: minmax(0, 1fr); } }
+
+footer { padding-block: 1rem 2.5rem; }
+footer .panel { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; padding: 1.4rem 1.8rem; font-size: .85rem; color: var(--muted); border-radius: 22px; }
+
+
+/* Service photos */
+.service { padding: 0 0 1.4rem; overflow: hidden; gap: .7rem; }
+.service > h3, .service > p { padding-inline: 1.3rem; }
+.svc-photo { aspect-ratio: 4 / 3; max-width: 100%; overflow: hidden; background: rgba(255, 255, 255, .08); }
+.svc-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .6, .2, 1); }
+.service:hover .svc-photo img { transform: scale(1.05); }
+.service > svg { position: relative; width: 50px; height: 50px; padding: 10px; margin: -2.2rem 0 0 1.1rem; border-radius: 50%; background: rgba(20, 36, 25, .7); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, .25); }
+@media (prefers-reduced-motion: reduce) { .svc-photo img { transition: none; } .service:hover .svc-photo img { transform: none; } }
+
+/* Plant cards */
+.plants-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.plant { display: flex; flex-direction: column; min-width: 0; border-radius: 20px; overflow: hidden; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); }
+.plant-photo { position: relative; aspect-ratio: 1; max-width: 100%; overflow: hidden; background: rgba(255, 255, 255, .08); }
+.plant-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .6, .2, 1); }
+.plant:hover .plant-photo img { transform: scale(1.05); }
+.zone-tag { position: absolute; left: 10px; top: 10px; padding: .25rem .65rem; border-radius: 999px; background: var(--lime); color: var(--on-lime); font-size: .78rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.plant-body { display: grid; gap: .3rem; padding: 1rem 1.1rem 1.2rem; }
+.plant .latin { font-size: 1.05rem; line-height: 1.3; }
+.plant h3 { font-size: 1rem; font-weight: 600; color: var(--lime); }
+.plant .note { color: var(--muted); font-size: .9rem; }
+@media (max-width: 1100px) { .plants-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .plants-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .plant-body { padding: .8rem .85rem 1rem; } .plant .note { font-size: .85rem; } }
+@media (prefers-reduced-motion: reduce) { .plant-photo img { transition: none; } .plant:hover .plant-photo img { transform: none; } }
+
+/* Motion: section reveal on scroll + plan that grows (enabled by script, skipped under reduced motion) */
+.rv { transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1), background-color .25s, border-color .25s; transition-delay: var(--d, 0ms), var(--d, 0ms), 0ms, 0ms; }
+.rv.pending { opacity: .2; transform: translateY(28px); }
+.pre .p-contour { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.go .p-contour { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.2, .6, .2, 1) forwards; animation-delay: calc(var(--i, 0) * 90ms); }
+.pre .grow, .go .grow { transform-box: fill-box; transform-origin: 50% 50%; }
+.pre .p-grass.grow, .go .p-grass.grow { transform-origin: 50% 100%; }
+.pre .grow { transform: scale(0); }
+.go .grow { animation: grow .8s cubic-bezier(.2, .9, .3, 1.15) both; animation-delay: calc(.9s + var(--g, 0) * 30ms); }
+@keyframes grow { from { transform: scale(0); } to { transform: scale(1); } }
+:where(.glass) { position: relative; }
+.glass::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1; opacity: 0; transition: opacity .35s;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 60%); }
+.glass.lit::before { opacity: 1; }
+
+/* Colour grade is baked into the WebP files (no live CSS filter or blend overlay),
+   so the hover zoom only moves an already-rendered layer and never re-paints the photo */
+.project figcaption, .zone-tag { z-index: 1; }
+
+/* Smooth hover zoom: a plain, gentle ease-in-out on a GPU layer; nothing else animates on the image */
+:root { --ease: cubic-bezier(.22, 1, .36, 1); --zoom: cubic-bezier(.33, 0, .2, 1); }
+.svc-photo, .plant-photo { position: relative; transform: translateZ(0); }
+.project img, .svc-photo img, .plant-photo img {
+  transform: translateZ(0) scale(1); will-change: transform; backface-visibility: hidden;
+  transition: transform 1.1s var(--zoom);
+}
+.project:hover img { transform: translateZ(0) scale(1.04); }
+.service:hover .svc-photo img, .plant:hover .plant-photo img { transform: translateZ(0) scale(1.05); }
+.btn { transition: background-color .5s var(--ease), color .5s var(--ease), border-color .5s var(--ease), transform .5s var(--ease); }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); transition-duration: .15s; }
+.nav a, .social, .ig-link, footer a { transition: color .45s var(--ease), background-color .45s var(--ease), border-color .45s var(--ease); }
+.service, .plant, .step, .price { transition: background-color .6s var(--ease), border-color .6s var(--ease); }
+.rv { transition: opacity .9s var(--ease), transform .9s var(--ease), background-color .6s var(--ease), border-color .6s var(--ease); transition-delay: var(--d, 0ms), var(--d, 0ms), 0ms, 0ms; }
+.glass::before { transition: opacity .7s var(--ease); }
+
+/* Plant filter */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 1.4rem; }
+.pill {
+  font: 500 .92rem/1 var(--f-body); color: var(--ink); cursor: pointer;
+  padding: .7rem 1.1rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .28); background: rgba(255, 255, 255, .06);
+  transition: background-color .45s var(--ease), color .45s var(--ease), border-color .45s var(--ease);
+}
+.pill:hover { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .55); }
+.pill[aria-pressed="true"] { background: var(--lime); color: var(--on-lime); border-color: var(--lime); }
+.filter-count { margin-left: auto; font-size: .85rem; color: var(--faint); font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) { .filter-count { flex-basis: 100%; margin: .2rem 0 0; } }
+.plant { transition: opacity .35s var(--ease), transform .45s var(--ease), background-color .6s var(--ease), border-color .6s var(--ease); }
+.plant.fading { opacity: 0; transform: scale(.97); }
+
+/* Contact form: chips, estimator, errors, confirmation */
+fieldset.field { border: 0; margin: 0; padding: 0; }
+legend { font-size: .9rem; font-weight: 500; padding: 0; margin-bottom: .5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { position: relative; cursor: pointer; font-weight: 500; }
+.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chip span {
+  display: inline-block; padding: .62rem 1rem; border-radius: 999px; font-size: .9rem; white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, .26); background: rgba(255, 255, 255, .06);
+  transition: background-color .45s var(--ease), color .45s var(--ease), border-color .45s var(--ease);
+}
+.chip:hover span { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .5); }
+.chip input:checked + span { background: var(--lime); color: var(--on-lime); border-color: var(--lime); }
+.chip input:focus-visible + span { outline: 2px solid var(--lime); outline-offset: 3px; }
+.estimate {
+  margin-top: .8rem; border-radius: 18px; overflow: hidden; transition: height .45s var(--ease);
+  background: linear-gradient(135deg, rgba(207, 232, 138, .16), rgba(255, 255, 255, .03)), rgba(20, 36, 25, .35);
+  border: 1px solid rgba(207, 232, 138, .38);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 18px 40px -28px rgba(0, 0, 0, .7);
+}
+.estimate-inner { padding: 1rem 1.15rem; display: grid; gap: .45rem; transition: opacity .18s ease, transform .3s var(--ease); }
+.estimate.swap .estimate-inner { opacity: 0; transform: translateY(4px); }
+.est-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; align-items: baseline; }
+.est-row span { color: var(--muted); font-size: .92rem; }
+.est-row b { font-family: var(--f-display); font-weight: 500; font-size: 1.1rem; color: var(--lime); font-variant-numeric: tabular-nums; }
+.est-foot { font-size: .8rem; color: var(--faint); }
+.est-note { display: grid; gap: .2rem; }
+.est-note b { font-family: var(--f-display); font-weight: 500; font-size: 1.05rem; color: var(--lime); }
+.est-note span { color: var(--muted); font-size: .9rem; }
+.err { font-size: .82rem; color: #F3B8A6; min-height: 0; }
+.err:empty { display: none; }
+input[aria-invalid="true"] { border-color: #F3B8A6; }
+.contact-grid > .thanks { grid-column: 2; grid-row: 1; align-self: start; }
+.thanks { display: grid; gap: 1rem; justify-items: start; padding: clamp(1.4rem, 3vw, 2.2rem); border-radius: 22px; }
+.thanks:focus { outline: none; }
+.thanks svg { width: 46px; height: 46px; color: var(--lime); }
+.thanks h3 { font-family: var(--f-display); font-weight: 500; font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.2; }
+.thanks .summary { margin: 0; display: grid; gap: .55rem; width: 100%; }
+.thanks .summary div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding-bottom: .55rem; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+.thanks dt { color: var(--faint); font-size: .88rem; }
+.thanks dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+.thanks.in { animation: card-in .6s var(--ease) both; }
+@keyframes card-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .contact-grid > .thanks { grid-column: 1; grid-row: auto; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-word { animation: none; }
+  .plant, .estimate, .estimate-inner, .thanks.in { transition: none; animation: none; }
+  .project img, .svc-photo img, .plant-photo img, .btn { transition: none; transform: none !important; }
+  .animate .p-contour { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+  .project img, .btn, .service { transition: none; }
+  .project:hover img { transform: none; }
+}
+</style>
+
+<div class="backdrop" aria-hidden="true"><img src="img/walkway.webp" alt="" decoding="async"></div>
+
+<header class="top wrap">
+  <div class="bar glass">
+    <a class="brand" href="#top" aria-label="Cedargrove, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M9 29.5h22" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M20 29.5V19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M20 21.5c-1.2-4.6-5-6.8-9.2-6.2.7 4.2 4.1 6.9 9.2 6.2z" fill="#CFE88A" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M20 19c1.4-5.4 5.8-8.3 11-7.6-.8 5.2-5 8.4-11 7.6z" fill="currentColor"/></svg>
+      Cedargrove
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#projects">Gardens</a>
+      <a href="#process">Process</a>
+      <a href="#plants">Plants</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-lime nav-cta" href="#contact">Book a site visit</a>
+    </nav>
+    <a class="btn btn-lime top-cta" href="#contact">Book a site visit</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-stage">
+      <img src="img/hero.webp" alt="Garden with a clipped lawn, boxwood spheres, ornamental grasses, and a gravel path against rolling hills" width="1400" height="933" fetchpriority="high" decoding="async">
+      <div class="hero-panel glass">
+        <h1>Gardens that grow better with age</h1>
+        <p class="lead">We design and plant private residential gardens across New York &amp; the Hudson Valley. Every plant is selected for your soil, shade, and winter hardiness—and we care for your garden ourselves during its first year.</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="#contact">Book a site visit</a>
+          <a class="btn btn-ghost" href="#projects">See our gardens</a>
+        </div>
+      </div>
+      <p class="hero-word" aria-hidden="true"><span>CEDAR</span><span>GROVE</span></p>
+      <div class="hero-badge glass">
+        <div><b>146</b><span>gardens planted</span></div>
+        <div><b>Since 2012</b><span>designing gardens</span></div>
+        <div><b>1 year</b><span>plant guarantee</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="panel glass split">
+      <div class="plan-box"><svg class="plan animate" id="hero-plan" viewBox="0 0 600 500" role="img" aria-label="Garden master plan: contour lines, a winding path, pine and serviceberry canopies, hydrangea and grass groupings"></svg></div>
+      <div>
+        <h2>Every garden starts on paper</h2>
+        <p>Before a single shovel hits the ground, you see your garden on the plan: where the path will run, which tree will shade the patio, and what will bloom under the windows in May and again in September.</p>
+        <ol class="legend">
+          <li><span class="n">1</span><span><span class="latin">Pinus sylvestris</span><br><small>Scots pine, the garden’s winter backbone</small></span></li>
+          <li><span class="n">2</span><span><span class="latin">Amelanchier lamarckii</span><br><small>serviceberry, blooms in April, turns red in fall</small></span></li>
+          <li><span class="n">3</span><span><span class="latin">Hydrangea paniculata</span><br><small>panicle hydrangea, blooms from July until frost</small></span></li>
+          <li><span class="n">4</span><span><span class="latin">Miscanthus sinensis</span><br><small>maiden grass, stands tall until March</small></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="services">
+    <div class="panel glass">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>We take on the whole garden, from first sketch to seasonal care, or handle a single phase based on your plans or another designer’s.</p>
+      </div>
+      <ul class="services">
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/design.webp" alt="Park master plan drawing with paths and lawns" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="2"/><path d="M9 28c5-1 7-6 12-6s6 4 10 3M9 19c4-1 6-5 10-5s7 3 12 2"/><circle class="acc" cx="27" cy="12" r="3" stroke="currentColor"/></svg>
+          <h3>Landscape design</h3>
+          <p>Master plan, plant palette, and construction drawings for the crew. A concept-only package is available too.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/planting.webp" alt="Hands in the soil planting a young seedling" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 6a9 9 0 0 1 8.5 6 7 7 0 0 1-1 13.5A9 9 0 0 1 12.5 25.5 7 7 0 0 1 11.5 12 9 9 0 0 1 20 6z"/><path d="M20 26v9M15 35h10"/><path class="acc" d="M20 30l-4-3M20 28l4-3" stroke="currentColor"/></svg>
+          <h3>Planting</h3>
+          <p>We source from trusted nurseries, plant with our own crew, and back every plant with a one-year guarantee.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/trees.webp" alt="Trunk and roots of a large old tree" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 4c6 0 10 5 10 11s-4 10-10 10-10-4-10-10S14 4 20 4z"/><path d="M20 25v6"/><path class="acc" d="M13 31h14l-2 5H15z" stroke="currentColor"/></svg>
+          <h3>Mature trees</h3>
+          <p>We plant balled-and-burlapped trees up to 25 ft tall, so your garden has real shade from the very first summer.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/lawn.webp" alt="Lawn mower on a freshly cut lawn" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M5 34h30"/><path d="M12 34c0-6-3-10-5-12M14 34c0-8 1-13 3-17M17 34c1-7 4-12 8-15M20 34c1-5 4-8 9-10"/><path class="acc" d="M27 34c0-4 2-7 5-9" stroke="currentColor"/></svg>
+          <h3>Lawns &amp; meadows</h3>
+          <p>Sod laid in a day, seeded lawn in a season, or a native meadow that needs mowing just twice a year.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/irrigation.webp" alt="Sprinkler watering a lawn under trees" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 5c5 7 9 12 9 17a9 9 0 0 1-18 0c0-5 4-10 9-17z"/><path class="acc" d="M15.5 23a4.5 4.5 0 0 0 4.5 4.5" stroke="currentColor"/></svg>
+          <h3>Irrigation</h3>
+          <p>Drip lines for beds and sprinklers for lawns, all controlled from your phone.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/paving.webp" alt="Stone path between ferns and flowers" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 9h13v9H5zM22 9h13v9H22zM5 22h8v9H5zM17 22h18v9H17z"/><path class="acc" d="M5 35h30" stroke="currentColor"/></svg>
+          <h3>Hardscape &amp; retaining walls</h3>
+          <p>Paths, patios, steps, and stone walls on slopes. We choose stone and pavers to suit the house.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/lighting.webp" alt="Garden at dusk with string lights and uplit trees" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 14v22M15 36h10"/><path d="M14 8h12l-2 6h-8z"/><path class="acc" d="M13 18l-4 3M27 18l4 3M20 17v4" stroke="currentColor" stroke-linecap="round"/></svg>
+          <h3>Landscape lighting</h3>
+          <p>Warm light on trees, paths, and steps, so the garden invites you out after dark.</p>
+        </li>
+        <li class="service">
+          <div class="svc-photo"><img src="img/services/care.webp" alt="Pruning shears trimming a shrub" loading="lazy" width="800" height="600" decoding="async"></div>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="6" y="9" width="28" height="26" rx="2"/><path d="M6 16h28M13 5v7M27 5v7"/><circle class="acc" cx="14" cy="23" r="1.6" fill="currentColor" stroke="none"/><circle cx="20" cy="23" r="1.6" fill="currentColor" stroke="none"/><circle cx="26" cy="23" r="1.6" fill="currentColor" stroke="none"/><circle cx="14" cy="29" r="1.6" fill="currentColor" stroke="none"/></svg>
+          <h3>Seasonal care</h3>
+          <p>Pruning, feeding, mulching, and winter prep, all on a year-round care plan.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="projects">
+    <div class="panel glass">
+      <div class="sec-head">
+        <h2>Recent gardens</h2>
+        <p>Photographed one to three years after planting, once the beds have filled in and the garden has found its shape.</p>
+      </div>
+      <div class="projects">
+        <figure class="project">
+          <img src="img/shade.webp" alt="Dining table under a tree canopy with peonies, catmint, and hostas in the foreground" loading="lazy" width="800" height="1067" style="object-position: 50% 62%" decoding="async">
+          <figcaption class="glass">
+            <h3>Shade garden by the patio</h3>
+            <p class="meta">Cold Spring, NY · 4,500 sq ft · 2024</p>
+            <p class="desc">We turned the space under an old maple into an outdoor dining spot. Peonies, catmint, and hostas take turns blooming from May through September.</p>
+          </figcaption>
+        </figure>
+        <figure class="project">
+          <img src="img/terrace.webp" alt="Multi-level courtyard with steps, espaliered trees, lawn, and wicker furniture" loading="lazy" width="800" height="600" decoding="async">
+          <figcaption class="glass">
+            <h3>Hillside courtyard</h3>
+            <p class="meta">Rhinebeck, NY · 6,900 sq ft · 2023</p>
+            <p class="desc">An 8 ft grade change became a series of terraces linked by steps. Pleached hornbeams screen the yard from the neighbors.</p>
+          </figcaption>
+        </figure>
+        <figure class="project">
+          <img src="img/grasses.webp" alt="Tall ornamental grasses, alliums, and low groundcovers beside a house with white siding" loading="lazy" width="800" height="1067" style="object-position: 50% 45%" decoding="async">
+          <figcaption class="glass">
+            <h3>Grass garden by the house</h3>
+            <p class="meta">Beacon, NY · 4,100 sq ft · 2024</p>
+            <p class="desc">We swapped the lawn for maiden grass and ornamental alliums. Since its second summer, nobody has had to water it.</p>
+          </figcaption>
+        </figure>
+        <figure class="project">
+          <img src="img/border.webp" alt="Path along a deep flower border of white and lilac phlox beneath large trees" loading="lazy" width="800" height="600" decoding="async">
+          <figcaption class="glass">
+            <h3>Flower border along the path</h3>
+            <p class="meta">Bedford, NY · 22,500 sq ft · 2022</p>
+            <p class="desc">Phlox and asters hand off to each other from July into October, while shrubs behind them hide the fence.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="process">
+    <div class="panel glass">
+      <div class="sec-head">
+        <h2>How we work</h2>
+        <p>From the first site visit to a garden that takes care of itself usually takes one season. You can stop after any phase.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="num">1</span><h3>Site visit</h3><p>We measure the property and grade changes, take a soil sample, and map where the shade falls.</p><span class="time">1 day</span></li>
+        <li class="step"><span class="num">2</span><h3>Concept</h3><p>We present the master plan and plant palette. Anything can change, from the paths to the flower colors.</p><span class="time">2–3 weeks</span></li>
+        <li class="step"><span class="num">3</span><h3>Construction plans</h3><p>Drawings for the crew: layout, planting plans, irrigation, lighting, and a detailed estimate.</p><span class="time">2–4 weeks</span></li>
+        <li class="step"><span class="num">4</span><h3>Installation</h3><p>Our own crew plants in spring or fall, when plants establish best.</p><span class="time">1 week +</span></li>
+        <li class="step"><span class="num">5</span><h3>First-year care</h3><p>We visit monthly and replace anything that doesn’t take, free of charge.</p><span class="time">12 months</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <figure class="quote glass" style="margin:0">
+      <blockquote>“We asked for a garden that wouldn’t need daily upkeep. Two years in, it looks even better than the first drawing.”</blockquote>
+      <cite>Elena &amp; Andrew · Garden in Garrison, NY</cite>
+    </figure>
+  </section>
+
+  <section class="sec wrap" id="plants">
+    <div class="panel glass">
+      <div class="sec-head">
+        <h2>Plants we rely on</h2>
+        <p>We plant what survives Hudson Valley winters (USDA Zones 5b–6a) and summer dry spells without daily watering. The zone badge on each photo shows the coldest zone a plant handles without protection: the lower the number, the hardier it is.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter plants">
+        <button type="button" class="pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-filter="sun" aria-pressed="false">Full Sun</button>
+        <button type="button" class="pill" data-filter="shade" aria-pressed="false">Shade</button>
+        <button type="button" class="pill" data-filter="winter" aria-pressed="false">Winter Structure</button>
+        <span class="filter-count" aria-live="polite">12 plants</span>
+      </div>
+      <ul class="plants-grid">
+          <li class="plant" data-tags="sun winter"><div class="plant-photo"><img src="img/plants/pinus.webp" alt="Pine branch with fresh new shoots" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Pinus sylvestris</p><h3>Scots Pine</h3><p class="note">Holds the garden’s structure in winter, when everything else is bare.</p></div></li>
+          <li class="plant" data-tags="sun winter"><div class="plant-photo"><img src="img/plants/thuja.webp" alt="Row of columnar arborvitae" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Thuja occidentalis ‘Smaragd’</p><h3>Emerald Green Arborvitae</h3><p class="note">A dense green privacy screen that never needs shearing.</p></div></li>
+          <li class="plant" data-tags="sun shade"><div class="plant-photo"><img src="img/plants/amelanchier.webp" alt="Serviceberry branch with white blossoms" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 4</span></div><div class="plant-body"><p class="latin">Amelanchier lamarckii</p><h3>Serviceberry</h3><p class="note">Blooms in April, sets berries in June, and turns red in fall.</p></div></li>
+          <li class="plant" data-tags="sun"><div class="plant-photo"><img src="img/plants/syringa.webp" alt="Lilac flower cluster" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Syringa vulgaris</p><h3>Common Lilac</h3><p class="note">May fragrance by the patio, and easygoing about soil.</p></div></li>
+          <li class="plant" data-tags="sun shade winter"><div class="plant-photo"><img src="img/plants/hydrangea.webp" alt="White hydrangea blooms" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 4</span></div><div class="plant-body"><p class="latin">Hydrangea paniculata ‘Limelight’</p><h3>Panicle Hydrangea</h3><p class="note">Blooms from July until frost; the dried flowers stand all winter.</p></div></li>
+          <li class="plant" data-tags="sun"><div class="plant-photo"><img src="img/plants/paeonia.webp" alt="Pink peony flowers" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Paeonia lactiflora</p><h3>Garden Peony</h3><p class="note">Lives in one spot for decades and blooms in June.</p></div></li>
+          <li class="plant" data-tags="sun"><div class="plant-photo"><img src="img/plants/phlox.webp" alt="Pink phlox flowers" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 4</span></div><div class="plant-body"><p class="latin">Phlox paniculata</p><h3>Tall Garden Phlox</h3><p class="note">Fragrant in the evening, blooms half the summer, and divides easily.</p></div></li>
+          <li class="plant" data-tags="sun winter"><div class="plant-photo"><img src="img/plants/echinacea.webp" alt="Coneflowers with orange centers" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Echinacea purpurea</p><h3>Purple Coneflower</h3><p class="note">Blooms July through September; its seed heads feed birds all winter.</p></div></li>
+          <li class="plant" data-tags="sun"><div class="plant-photo"><img src="img/plants/lavandula.webp" alt="Flowering lavender stems" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 5</span></div><div class="plant-body"><p class="latin">Lavandula angustifolia</p><h3>English Lavender</h3><p class="note">For dry, sunny spots, and fragrant at the lightest touch.</p></div></li>
+          <li class="plant" data-tags="sun"><div class="plant-photo"><img src="img/plants/nepeta.webp" alt="Lavender-blue catmint flowers" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 4</span></div><div class="plant-body"><p class="latin">Nepeta ‘Walker’s Low’</p><h3>Catmint</h3><p class="note">A lavender-blue haze from June to September if you shear it after the first flush.</p></div></li>
+          <li class="plant" data-tags="shade"><div class="plant-photo"><img src="img/plants/hosta.webp" alt="Lush hosta foliage" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 3</span></div><div class="plant-body"><p class="latin">Hosta</p><h3>Hosta</h3><p class="note">Big, lush leaves for the shade beneath trees.</p></div></li>
+          <li class="plant" data-tags="sun winter"><div class="plant-photo"><img src="img/plants/miscanthus.webp" alt="Feathery maiden grass plumes" loading="lazy" width="700" height="700" decoding="async"><span class="zone-tag">Zone 5</span></div><div class="plant-body"><p class="latin">Miscanthus sinensis ‘Gracillimus’</p><h3>Maiden Grass</h3><p class="note">Stands dry and golden until March and keeps its shape under snow.</p></div></li>
+        </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="pricing">
+    <div class="panel glass">
+      <div class="sec-head">
+        <h2>Pricing</h2>
+        <p>We quote installation once the construction plans are done and every plant and task is accounted for.</p>
+      </div>
+      <div class="prices">
+        <div class="price"><h3>Site visit</h3><p>Survey, soil sample, and a conversation about what you want. Credited toward your design fee.</p><span class="sum">$350</span></div>
+        <div class="price main"><h3>Garden concept</h3><p>Master plan, plant palette, and two rounds of revisions. Where most clients begin.</p><span class="sum">from $1.20 / sq ft</span></div>
+        <div class="price"><h3>Construction &amp; planting plans</h3><p>A full set of drawings and a detailed estimate for installation.</p><span class="sum">from $2.50 / sq ft</span></div>
+        <div class="price"><h3>Installation &amp; first-year care</h3><p>Plants, crew labor, and monthly care visits.</p><span class="sum">Custom quote</span></div>
+      </div>
+      <p class="price-note">2026 rates for New York &amp; the Hudson Valley. Properties over 30,000 sq ft are quoted individually.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="contact">
+    <div class="panel glass contact-grid">
+      <div>
+        <h2 style="font-family:var(--f-display); font-weight:500; font-size:clamp(1.9rem, 3.8vw, 3.2rem); line-height:1.05; letter-spacing:-0.02em">Contact</h2>
+        <p class="intro">We’re open Monday through Saturday, 9 a.m. to 6 p.m., closed Sundays. Send us a request and we’ll call to schedule a site visit. A rough lot size and a few words about what you have in mind are all we need.</p>
+        <div class="direct">
+          <div><span>Phone</span><b>+1 (845) 555-0194</b></div>
+          <div><span>Email</span><b>hello@cedargrovestudio.com</b></div>
+          <div><span>Studio</span><b>Beacon, Hudson Valley, NY</b></div>
+          <div><span>Social</span><div class="socials"><a class="social" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="social" href="https://www.tiktok.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.720 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.470 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>TikTok</a></div></div>
+        </div>
+      </div>
+      <form id="lead" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="err-name"><span class="err" id="err-name"></span></div>
+        <div class="field"><label for="f-place">Town</label><input id="f-place" name="place" placeholder="e.g., Cold Spring, NY"></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+1 (___) ___-____" aria-describedby="err-contact"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="err-contact"></div>
+        <span class="err full" id="err-contact"></span>
+        <fieldset class="field full chips-field">
+          <legend>Lot size</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="area" value="under3k"><span>Under 3,000 sq ft</span></label>
+            <label class="chip"><input type="radio" name="area" value="3k-10k" checked><span>3,000–10,000 sq ft</span></label>
+            <label class="chip"><input type="radio" name="area" value="10k-30k"><span>10,000–30,000 sq ft</span></label>
+            <label class="chip"><input type="radio" name="area" value="over30k"><span>Over 30,000 sq ft</span></label>
+            <label class="chip"><input type="radio" name="area" value="unsure"><span>Not sure yet</span></label>
+          </div>
+          <div class="estimate" aria-live="polite"><div class="estimate-inner"></div></div>
+        </fieldset>
+        <div class="field full"><label for="f-wish">What would you like?</label><textarea id="f-wish" name="wish" placeholder="Shade by the patio, less lawn, something blooming under the windows…"></textarea></div>
+        <p class="hint full field">We only use your phone number to schedule the visit. No newsletters, ever.</p>
+        <button class="btn btn-lime" type="submit">Book a site visit</button>
+      </form>
+      <div class="thanks glass" id="thanks" hidden tabindex="-1">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12.5 20.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Thanks! We'll reach out within 24 hours.</h3>
+        <dl class="summary"></dl>
+        <p class="hint">Interactive portfolio showcase — form submission is simulated for demonstration.</p>
+        <button class="btn btn-ghost" type="button" id="again">Send another request</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="panel glass">
+    <span>Cedargrove Landscape Studio. New York &amp; the Hudson Valley. <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></span>
+    <span>Conceptual studio showcase built for UI/UX &amp; frontend portfolio demonstration. Photos from Unsplash: Raelle Cameron, Randy Fath, Tile Merchant Ireland, Elijah Crouch, Martina Jorden, Naoki Suzuki, Art Institute of Chicago, Jonathan Kemper, Felix Mittermeier, Daniel Watson, Nadin Nandin, Declan Sun, Ella de Kross, Margarita Shtyfura, Leonhard Niederwimmer, WILLIAM Hirst, Anya Chernykh, Yoksel Zok, Kyle Vaughn, Rebecca, Aravind Reddy Tarugu, Alissa Kennedy, Baraa Jalahej, Ronin, Rui YAO, Robert Chen.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg', TAU = Math.PI * 2;
+  function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  const f = n => n.toFixed(1);
+  function closed(pts) {
+    const n = pts.length; let d = 'M' + f(pts[0][0]) + ',' + f(pts[0][1]);
+    for (let i = 0; i < n; i++) {
+      const p0 = pts[(i - 1 + n) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
+      d += 'C' + f(p1[0] + (p2[0] - p0[0]) / 6) + ',' + f(p1[1] + (p2[1] - p0[1]) / 6) + ' ' + f(p2[0] - (p3[0] - p1[0]) / 6) + ',' + f(p2[1] - (p3[1] - p1[1]) / 6) + ' ' + f(p2[0]) + ',' + f(p2[1]);
+    }
+    return d + 'Z';
+  }
+  function blob(cx, cy, rx, ry, rand, wob) {
+    const ph = [rand() * TAU, rand() * TAU, rand() * TAU], pts = [];
+    for (let i = 0; i < 28; i++) {
+      const a = i / 28 * TAU, w = 1 + wob * (.55 * Math.sin(2 * a + ph[0]) + .3 * Math.sin(3 * a + ph[1]) + .15 * Math.sin(5 * a + ph[2]));
+      pts.push([cx + Math.cos(a) * rx * w, cy + Math.sin(a) * ry * w]);
+    }
+    return closed(pts);
+  }
+  function contours(g, rand, cx, cy, count, r0, step) {
+    const ph = [rand() * TAU, rand() * TAU, rand() * TAU];
+    for (let k = 0; k < count; k++) {
+      const r = r0 + k * step, pts = [];
+      for (let i = 0; i < 40; i++) {
+        const a = i / 40 * TAU, w = 1 + .17 * Math.sin(2 * a + ph[0] + k * .12) + .08 * Math.sin(3 * a + ph[1]) + .04 * Math.sin(5 * a + ph[2] - k * .2);
+        pts.push([cx + Math.cos(a) * r * w * 1.3, cy + Math.sin(a) * r * w * .82]);
+      }
+      el('path', { d: closed(pts), class: 'p-contour' + (k % 4 === 3 ? ' major' : ''), pathLength: 1 }, g).style.setProperty('--i', k);
+    }
+  }
+  function canopy(g, cx, cy, r, rand, big) {
+    const n = 9 + Math.floor(rand() * 4), off = rand() * TAU; let d = '';
+    for (let i = 0; i <= n; i++) {
+      const a = off + i / n * TAU, x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r;
+      d += i === 0 ? 'M' + f(x) + ',' + f(y) : 'A' + f(r * .36) + ',' + f(r * .36) + ' 0 0 1 ' + f(x) + ',' + f(y);
+    }
+    el('path', { d: d + 'Z', class: 'p-canopy' + (big ? ' big' : '') }, g);
+    el('circle', { cx: f(cx), cy: f(cy), r: 1.8, class: 'p-trunk' }, g);
+  }
+  function shrubs(g, cx, cy, count, rand) {
+    for (let i = 0; i < count; i++) {
+      const a = rand() * TAU, d = rand() * 16;
+      el('circle', { cx: f(cx + Math.cos(a) * d), cy: f(cy + Math.sin(a) * d * .8), r: f(5 + rand() * 5), class: 'p-shrub' }, g);
+    }
+  }
+  function grass(g, cx, cy, size) {
+    for (let i = 0; i < 7; i++) {
+      const a = -Math.PI / 2 + (i - 3) * .32;
+      el('line', { x1: f(cx), y1: f(cy), x2: f(cx + Math.cos(a) * size), y2: f(cy + Math.sin(a) * size), class: 'p-grass' }, g);
+    }
+  }
+  function tag(g, x, y, n) { const t = el('g', { class: 'p-tag' }, g); el('circle', { cx: x, cy: y, r: 9 }, t); el('text', { x: x, y: y }, t).textContent = n; }
+
+  const svg = document.getElementById('hero-plan');
+  if (svg) {
+    const W = 600, H = 500, rand = rng(7);
+    const defs = el('defs', {}, svg);
+    const pat = el('pattern', { id: 'hatch', width: 7, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)', class: 'p-hatch' }, defs);
+    el('line', { x1: 0, y1: 0, x2: 0, y2: 7 }, pat);
+    const g = el('g', {}, svg);
+    el('path', { d: blob(330, 300, 175, 120, rand, .16), fill: 'url(#hatch)', class: 'p-lawn' }, g);
+    contours(g, rand, 400, 330, 9, 22, 24);
+    el('rect', { x: -2, y: -2, width: 190, height: 120, class: 'p-house' }, g);
+    el('text', { x: 18, y: 30, class: 'p-text' }, g).textContent = 'House';
+    el('rect', { x: 188, y: 30, width: 70, height: 88, fill: 'url(#hatch)', class: 'p-house' }, g);
+    el('text', { x: 196, y: 48, class: 'p-text' }, g).textContent = 'Patio';
+    const road = 'M258,96 C330,120 300,200 250,250 S150,370 210,520';
+    el('path', { d: road, class: 'p-band-out' }, g); el('path', { d: road, class: 'p-band-in' }, g);
+    [[90, 210, 46], [70, 330, 40], [120, 430, 44], [530, 120, 42]].forEach(([x, y, r]) => canopy(g, x, y, r, rand, true));
+    [[400, 160, 26], [480, 230, 24]].forEach(([x, y, r]) => canopy(g, x, y, r, rand, false));
+    [[330, 120], [310, 160], [440, 420]].forEach(([x, y]) => shrubs(g, x, y, 5, rand));
+    for (let i = 0; i < 14; i++) grass(g, 360 + (i % 7) * 18 + rand() * 6, 250 + Math.floor(i / 7) * 22 + rand() * 6, 9);
+    tag(g, 90, 210, 1); tag(g, 400, 160, 2); tag(g, 330, 120, 3); tag(g, 414, 262, 4);
+    const nx = W - 34, ny = 36;
+    el('circle', { cx: nx, cy: ny, r: 13, class: 'p-mark' }, g);
+    el('path', { d: `M${nx},${ny - 11} L${nx + 5},${ny + 6} L${nx},${ny + 2} Z`, class: 'p-mark-fill' }, g);
+    el('text', { x: nx - 3.5, y: ny - 17, class: 'p-text' }, g).textContent = 'N';
+    const sx = 22, sy = H - 22;
+    el('rect', { x: sx, y: sy - 4, width: 25, height: 4, class: 'p-mark-fill' }, g);
+    el('rect', { x: sx + 25, y: sy - 4, width: 25, height: 4, class: 'p-mark' }, g);
+    [['0', 0], ['15', 25], ['30 ft', 50]].forEach(([t, dx]) => el('text', { x: sx + dx - 2, y: sy + 11, class: 'p-text' }, g).textContent = t);
+  }
+
+  // Mobile menu: toggles the drawer, closes on link click, Escape, or a tap outside
+  const top = document.querySelector('.top'), menuBtn = top.querySelector('.menu-btn');
+  function setMenu(open) {
+    top.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  menuBtn.addEventListener('click', () => setMenu(!top.classList.contains('open')));
+  top.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
+  document.addEventListener('click', e => { if (top.classList.contains('open') && !top.contains(e.target)) setMenu(false); });
+  matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  // Plant filter: fade non-matching cards out, collapse them, then fade matching ones in
+  const pills = [...document.querySelectorAll('.filters .pill')], plants = [...document.querySelectorAll('.plant')];
+  const count = document.querySelector('.filter-count');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let filterTimer = 0;
+  pills.forEach(p => p.addEventListener('click', () => {
+    const f = p.dataset.filter;
+    pills.forEach(b => b.setAttribute('aria-pressed', b === p));
+    const show = plants.filter(el => f === 'all' || el.dataset.tags.split(' ').includes(f));
+    count.textContent = show.length + (show.length === 1 ? ' plant' : ' plants');
+    clearTimeout(filterTimer);
+    plants.forEach(el => el.classList.add('fading'));
+    filterTimer = setTimeout(() => {
+      plants.forEach(el => { el.hidden = !show.includes(el); });
+      void plants[0].parentElement.offsetHeight; // commit the faded state so the fade-in transition runs
+      show.forEach(el => el.classList.remove('fading'));
+    }, calm.matches ? 0 : 260);
+  }));
+
+  // Lot-size estimator
+  const EST = {
+    'under3k': { label: 'Under 3,000 sq ft', rows: [['Estimated concept', '~$2,500 – $3,600'], ['Full plans', '~$5,000 – $7,500']] },
+    '3k-10k': { label: '3,000–10,000 sq ft', rows: [['Estimated concept', '~$3,600 – $12,000'], ['Full plans', '~$7,500 – $25,000']] },
+    '10k-30k': { label: '10,000–30,000 sq ft', rows: [['Estimated concept', '~$12,000 – $36,000'], ['Full plans', '~$25,000 – $75,000']] },
+    'over30k': { label: 'Over 30,000 sq ft', note: ['Custom acreage proposal', 'Starts with a $350 site walk-through.'] },
+    'unsure': { label: 'Not sure yet', note: ['Measured during the $350 site visit', 'Credited toward your design fee.'] }
+  };
+  const form = document.getElementById('lead'), est = form.querySelector('.estimate'), estInner = est.querySelector('.estimate-inner');
+  function estimateHTML(k) {
+    const e = EST[k];
+    if (e.rows) return e.rows.map(([a, b]) => `<div class="est-row"><span>${a}</span><b>${b}</b></div>`).join('') + '<p class="est-foot">Design fees only. Installation is quoted after the plans.</p>';
+    return `<div class="est-note"><b>${e.note[0]}</b><span>${e.note[1]}</span></div>`;
+  }
+  let estTimer = 0;
+  function renderEstimate(animate) {
+    const k = form.elements.area.value;
+    if (!animate || calm.matches) { estInner.innerHTML = estimateHTML(k); est.style.height = ''; return; }
+    clearTimeout(estTimer);
+    est.style.height = est.offsetHeight + 'px';
+    est.classList.add('swap');
+    estTimer = setTimeout(() => {
+      estInner.innerHTML = estimateHTML(k);
+      est.style.height = estInner.offsetHeight + 'px';
+      est.classList.remove('swap');
+      estTimer = setTimeout(() => { est.style.height = ''; }, 450);
+    }, 180);
+  }
+  renderEstimate(false);
+  form.querySelectorAll('input[name="area"]').forEach(r => r.addEventListener('change', () => renderEstimate(true)));
+
+  // Validation + confirmation card (no server behind this page)
+  const thanks = document.getElementById('thanks'), summary = thanks.querySelector('.summary');
+  const errName = document.getElementById('err-name'), errContact = document.getElementById('err-contact');
+  const F = form.elements;
+  const phoneOk = () => F.phone.value.replace(/\D/g, '').length >= 10;
+  const emailOk = () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(F.email.value.trim());
+  function validate() {
+    const nameOk = !!F.name.value.trim();
+    const contactOk = phoneOk() || emailOk();
+    errName.textContent = nameOk ? '' : 'Please add your name.';
+    errContact.textContent = contactOk ? '' : 'Add a phone number or an email so we can reach you.';
+    F.name.setAttribute('aria-invalid', !nameOk);
+    [F.phone, F.email].forEach(i => i.setAttribute('aria-invalid', !contactOk));
+    if (!nameOk) F.name.focus(); else if (!contactOk) (F.phone.value ? F.phone : F.email).focus();
+    return nameOk && contactOk;
+  }
+  [F.name, F.phone, F.email].forEach(i => i.addEventListener('input', () => { if (i.getAttribute('aria-invalid') === 'true') validate(); }));
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!validate()) return;
+    const e1 = EST[F.area.value];
+    const rows = [['Name', F.name.value.trim()], ['Lot size', e1.label]];
+    if (e1.rows) rows.push(['Concept estimate', e1.rows[0][1]]);
+    rows.push(['We’ll contact you', [phoneOk() && F.phone.value.trim(), emailOk() && F.email.value.trim()].filter(Boolean).join(' · ')]);
+    if (F.place.value.trim()) rows.push(['Town', F.place.value.trim()]);
+    summary.innerHTML = rows.map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
+    form.hidden = true; thanks.hidden = false;
+    thanks.classList.remove('in'); void thanks.offsetWidth; thanks.classList.add('in');
+    thanks.focus({ preventScroll: true });
+  });
+  document.getElementById('again').addEventListener('click', () => {
+    form.reset(); renderEstimate(false);
+    [F.name, F.phone, F.email].forEach(i => i.removeAttribute('aria-invalid'));
+    errName.textContent = errContact.textContent = '';
+    thanks.hidden = true; form.hidden = false; F.name.focus();
+  });
+})();
+</script>
+
+<script>
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+
+  // Section reveal, staggered within each group
+  const sel = '.sec-head, .service, .plant, .project, .step, .price, .table-wrap, .plan-frame, .plan-box, .plan-text, .quote, .services-cta, #lead, .direct, .photo-band blockquote';
+  const items = [...document.querySelectorAll(sel)];
+  items.forEach(el => {
+    const sibs = [...el.parentElement.children].filter(c => c.classList[0] && c.classList[0] === el.classList[0]);
+    el.style.setProperty('--d', Math.min(sibs.indexOf(el), 6) * 80 + 'ms');
+    el.classList.add('rv', 'pending');
+  });
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.remove('pending'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
+  items.forEach(el => io.observe(el));
+
+  // Plan: contours draw, then trees, shrubs and grasses grow from left to right
+  const plan = document.getElementById('hero-plan');
+  if (plan) {
+    plan.classList.remove('animate');
+    const grow = [...plan.querySelectorAll('.p-canopy, .p-trunk, .p-shrub, .p-grass, .p-tag')];
+    grow.sort((a, b) => a.getBBox().x - b.getBBox().x);
+    grow.forEach((el, i) => { el.classList.add('grow'); el.style.setProperty('--g', Math.round(i / grow.length * 40)); });
+    plan.querySelectorAll('.p-contour').forEach((p, k) => p.style.setProperty('--i', k));
+    plan.classList.add('pre');
+    const po = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { plan.classList.replace('pre', 'go'); po.disconnect(); }
+    }), { threshold: .35 });
+    po.observe(plan);
+  }
+})();
+</script>
+
+<script>
+(function () {
+  // Light that follows the cursor across glass panels
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  // The light eases toward the cursor every frame instead of jumping to it
+  let lit = null, raf = 0, px = 0, py = 0, cx = 0, cy = 0;
+  function tick() {
+    raf = 0;
+    if (!lit) return;
+    cx += (px - cx) * .12; cy += (py - cy) * .12;
+    const r = lit.getBoundingClientRect();
+    lit.style.setProperty('--mx', (cx - r.left).toFixed(1) + 'px');
+    lit.style.setProperty('--my', (cy - r.top).toFixed(1) + 'px');
+    if (Math.abs(px - cx) > .3 || Math.abs(py - cy) > .3) raf = requestAnimationFrame(tick);
+  }
+  document.addEventListener('pointermove', e => {
+    px = e.clientX; py = e.clientY;
+    const g = e.target.closest && e.target.closest('.glass');
+    if (g !== lit) {
+      if (lit) lit.classList.remove('lit');
+      lit = g;
+      if (g) { cx = px; cy = py; g.classList.add('lit'); }
+    }
+    if (!raf) raf = requestAnimationFrame(tick);
+  }, { passive: true });
+  document.addEventListener('pointerleave', () => { if (lit) lit.classList.remove('lit'); lit = null; });
+})();
+</script>
+
+</body></html>
